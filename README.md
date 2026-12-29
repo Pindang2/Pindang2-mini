@@ -2,6 +2,8 @@
 
 Pindang2가 만든 작은 도구들을 모았습니다. 각 프로젝트는 독립 저장소에서 개발하고, 이곳에는 함께 내려받을 수 있는 버전을 Git 서브모듈로 연결합니다.
 
+[매일 한국 시간 오전 4시 17분](https://github.com/Pindang2/Pindang2-mini/actions/workflows/update-submodules.yml)에 각 프로젝트의 기본 브랜치를 확인합니다. 새 커밋이 있으면 이 저장소의 서브모듈 참조를 갱신합니다.
+
 ## 프로젝트
 
 | 프로젝트 | 소개 | 사용 설명서 |
