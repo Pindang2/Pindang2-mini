@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#39332e">
+  <meta name="description" content="필요해서 만들다 보니 여기까지 왔습니다. Pindang2가 만든 작은 도구들을 둘러보세요.">
+  <title>Pindang2-Mini</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/yard.css">
+  <script defer src="assets/yard.js"></script>
+  <script defer src="assets/wind.js"></script>
+</head>
+<body>
+  <main class="yard" aria-label="Pindang2 미니 프로젝트">
+    <picture class="floor" aria-hidden="true">
+      <source media="(max-aspect-ratio: 4/5)" srcset="assets/floor-mobile.webp">
+      <img src="assets/floor.webp" alt="" fetchpriority="high">
+    </picture>
+    <canvas class="weather" id="grit" aria-hidden="true"></canvas>
+    <canvas class="weather" id="ground" aria-hidden="true"></canvas>
+
+    <header class="brand">
+      <h1><img class="sign" src="assets/sign.webp" alt="Pindang2-Mini" fetchpriority="high"></h1>
+      <p class="intro chalk">필요해서 만들다 보니<br>여기까지 왔습니다.</p>
+    </header>
+
+    <nav class="tools" aria-label="현장 메뉴">
+      <button type="button" class="tape sound" id="sound" hidden aria-pressed="false" aria-label="공사장 소리">
+        <svg class="speaker" viewBox="0 0 30 26" aria-hidden="true">
+          <path d="M3 9l5-.2 7-6 .4 20-7-5.4-5.5-.2Z"/>
+          <path class="mute" d="M20 10l7 7m-.2-7-6.7 7"/>
+          <path class="playing" d="M19 9q5 4 0 9m4-13q9 8 0 17"/>
+        </svg>
+        <span>소리 켜기</span>
+      </button>
+      <a class="tape github" href="https://github.com/Pindang2/Pindang2-mini" target="_blank" rel="noopener noreferrer" aria-label="GitHub 저장소 열기 (새 탭)"><span>GitHub ↗</span></a>
+    </nav>
+    <audio id="ambience" src="assets/site.mp3" loop preload="none"></audio>
+
+    <section class="projects" aria-label="프로젝트">
+      <a class="board" href="JARIJIDO/index.html" target="_blank" rel="noopener" aria-label="JARIJIDO 좌석 배치도 편집기 열기 (새 탭)">
+        <img src="assets/board.webp" alt="JARIJIDO 좌석 배치도 편집기 열기" fetchpriority="high">
+      </a>
+      <div class="camera chalk" role="img" aria-label="CAMERA 구상 중">
+        <svg viewBox="0 0 220 240" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke-width="2.4" stroke-dasharray="10 8 5 7 15 6"
+              d="M6 108Q5 73 10 57L17 45 40 40Q74 39 91 32L127 33Q159 36 183 37Q207 42 210 54L212 172Q214 211 204 219L177 223 69 225 25 223Q7 220 7 202Z"/>
+            <g stroke-width="3.9">
+              <path d="M101 23L93 7M112 18l2-15m9 18 9-11M53 80l-1-12 27-2 .5 11M32 85l45-4 13-23 39-.5 13 20L186 77l1 77-154-1Z"/>
+              <path d="M33 96l43-2m66-3h42M34 140h36m76-1h40M156 102h17l-.1 10-17 .5Z"/>
+              <path d="M110 78c-51-1-54 76 1 76 53-1 48-78-1-76Zm0 9c-38 0-40 57 1 57 39 0 38-59-1-57Z"/>
+              <path stroke-width="1.9" d="M100 96q-12 5-12 20m20-35c-46 2-44 68 3 70M28 152l159-1"/>
+            </g>
+          </g>
+        </svg>
+        <span class="camera-title" aria-hidden="true">CAMERA</span>
+        <span class="stamp" aria-hidden="true">구상 중</span>
+      </div>
+      <div class="loop"><img src="assets/loop.webp" alt="LOOP 구상 중"></div>
+    </section>
+
+    <canvas class="weather" id="air" aria-hidden="true"></canvas>
+    <button type="button" class="wind" id="wind" hidden aria-pressed="true" aria-label="바람 효과" title="바람 멈추기">
+      <svg viewBox="0 0 54 30" aria-hidden="true">
+        <path d="M5 10h17c9 0 7-11 .2-8-1 .6-2 2-2 3M2 15h30c9 0 8-12 2-10q-3 1-3 4M9 20h15c8 0 6 10 0 8q-2-.7-2-3"/>
+        <path class="playing" d="M44 10v12m7-12v12" stroke-width="3.5"/>
+        <path class="mute" d="M44 10l8 6-8 6Z"/>
+      </svg>
+    </button>
+    <span role="status" id="sound-status"></span>
+  </main>
+</body>
+</html>
