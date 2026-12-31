@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 170" fill="none" stroke="#161717" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round">
+  <defs><g id="desk"><path d="M0 1L76 0 75 32 1 33Z M8 1Q6 -16 17 -14H26Q32 -13 30 0 M48 0Q46 -16 55 -14H64Q71 -14 69 0 M8 33Q7 49 17 47H23Q32 48 31 33M47 33Q46 48 58 47H62Q71 47 69 32"/><path stroke-width="2" d="M10 -10H29M50 -10H68M11 43H29M49 43H68"/></g></defs>
+  <path d="M5 88L6 5 302 6 304 164 5 165V121M6 121Q39 121 39 88H5"/>
+  <use href="#desk" x="36" y="31"/><use href="#desk" x="144" y="31"/><use href="#desk" x="36" y="106"/><use href="#desk" x="144" y="106"/>
+  <path d="M249 6V47H302M249 27L268 7M249 45L288 7M270 47L301 16M289 46L302 33M254 128H281L277 147H259ZM268 127Q231 93 264 111Q265 68 274 106Q309 93 268 127Z"/>
+</svg>

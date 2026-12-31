@@ -8,6 +8,9 @@
   <title>Pindang2-Mini</title>
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/yard.css">
+  <link rel="stylesheet" href="assets/cards.css">
+  <script defer src="projects.js"></script>
+  <script defer src="assets/cards.js"></script>
   <script defer src="assets/yard.js"></script>
   <script defer src="assets/wind.js"></script>
 </head>
@@ -38,28 +41,8 @@
     </nav>
     <audio id="ambience" src="assets/site.mp3" loop preload="none"></audio>
 
-    <section class="projects" aria-label="프로젝트">
-      <a class="board" href="JARIJIDO/index.html" target="_blank" rel="noopener" aria-label="JARIJIDO 좌석 배치도 편집기 열기 (새 탭)">
-        <img src="assets/board.webp" alt="JARIJIDO 좌석 배치도 편집기 열기" fetchpriority="high">
-      </a>
-      <div class="camera chalk" role="img" aria-label="CAMERA 구상 중">
-        <svg viewBox="0 0 220 240" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-            <path stroke-width="2.4" stroke-dasharray="10 8 5 7 15 6"
-              d="M6 108Q5 73 10 57L17 45 40 40Q74 39 91 32L127 33Q159 36 183 37Q207 42 210 54L212 172Q214 211 204 219L177 223 69 225 25 223Q7 220 7 202Z"/>
-            <g stroke-width="3.9">
-              <path d="M101 23L93 7M112 18l2-15m9 18 9-11M53 80l-1-12 27-2 .5 11M32 85l45-4 13-23 39-.5 13 20L186 77l1 77-154-1Z"/>
-              <path d="M33 96l43-2m66-3h42M34 140h36m76-1h40M156 102h17l-.1 10-17 .5Z"/>
-              <path d="M110 78c-51-1-54 76 1 76 53-1 48-78-1-76Zm0 9c-38 0-40 57 1 57 39 0 38-59-1-57Z"/>
-              <path stroke-width="1.9" d="M100 96q-12 5-12 20m20-35c-46 2-44 68 3 70M28 152l159-1"/>
-            </g>
-          </g>
-        </svg>
-        <span class="camera-title" aria-hidden="true">CAMERA</span>
-        <span class="stamp" aria-hidden="true">구상 중</span>
-      </div>
-      <div class="loop"><img src="assets/loop.webp" alt="LOOP 구상 중"></div>
-    </section>
+    <section class="projects" aria-label="프로젝트"></section>
+    <noscript><a class="tape" href="JARIJIDO/index.html">JARIJIDO 열기 ↗</a></noscript>
 
     <canvas class="weather" id="air" aria-hidden="true"></canvas>
     <button type="button" class="wind" id="wind" hidden aria-pressed="true" aria-label="바람 효과" title="바람 멈추기">
